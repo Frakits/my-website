@@ -1,0 +1,100 @@
+.letter-card {
+    position: relative;
+    display: inline-block;
+}
+
+/* Main card */
+.letter-card .card {
+    position: relative;
+    z-index: 10; /* base card */
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Pen in front */
+.pen {
+    position: absolute;
+    left: -450px;
+    top: 55%;
+    transform: translateY(-50%);
+    z-index: 30;
+    height: auto;
+}
+
+.letter-card .bunnies,
+.letter-card .ice,
+.letter-card .flower,
+.letter-card .bowtie,
+.letter-card .bell-flower,
+.letter-card .rose-petals,
+.letter-card .roses,
+.letter-card .tiny-flower {
+    position: absolute;
+    z-index: 20; /* in front of card */
+    height: auto;
+}
+
+.letter-card .bg {
+    position: absolute;
+    z-index: 21; /* in front of card */
+    height: auto;
+}
+
+/* Individual positioning */
+.letter-card .bg {
+    top: 54.5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 190%;
+}
+
+.letter-card .bunnies {
+    top: 65%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+    width: 195%;
+}
+
+.letter-card .ice {
+    top: 67%;
+    left: 49%;
+    transform: translate(-50%, -50%);
+    width: 200%;
+}
+
+.letter-card .flower {
+    top: 72%;
+    left: 54%;
+    transform: translate(-50%, -50%);
+}
+
+.letter-card .bowtie {
+    top: 72%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+}
+
+.letter-card .bell-flower {
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.letter-card .rose-petals {
+    top: 72%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.letter-card .roses {
+    top: 55%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+}
+
+.letter-card .tiny-flower {
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

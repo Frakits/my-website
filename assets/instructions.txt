@@ -1,0 +1,13 @@
+- please use Vue for making the website
+
+- there are 3 sections, represented by the mail buttons. Make sure to give a hint that those are clickable
+- each section should be separated into different webpages (like index/main.html, index/gallery.html)
+- sections shall be
+  - main (the one you see in the concept)
+  - gallery (a page dedicated to my art)
+  - extras (where i list the things i worked on and my hobbies and shit)
+  
+- make sure to parse the gallery using pinterest api (all my art is on pinterest already)
+- clicking on them should bring it to the pinterest page
+
+- i'll take over for the extra tab (hopefully)
